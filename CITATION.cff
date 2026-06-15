@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use or cite this work, please credit it as below."
+title: "claude-skills-public"
+abstract: "Claude Code skills: game design, procedural generation, LLM security, art consistency"
+type: dataset
+authors:
+  - given-names: "Ismaël"
+    family-names: "Joffroy Chandoutis"
+    website: "https://github.com/12georgiadis"
+repository-code: "https://github.com/12georgiadis/claude-skills-public"
+url: "https://github.com/12georgiadis/claude-skills-public"
+license: CC-BY-NC-ND-4.0
