@@ -33,3 +33,5 @@ done
 ```
 
 Source: adapted from [vibeship-spawner-skills](https://github.com/vibeforge1111/vibeship-spawner-skills)
+
+By [Ismaël Joffroy Chandoutis](https://ismaeljoffroychandoutis.com).
