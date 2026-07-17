@@ -1,3 +1,5 @@
+**English** · [Français](README.fr.md)
+
 # Claude Skills — Game Dev, Security & Art
 
 Open-source skills collection for Claude Code.
